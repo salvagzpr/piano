@@ -9,3 +9,5 @@ Aplicación web para practicar piano: ruta de oído y de lectura por niveles, ac
 `index.html` se genera a partir de otro repositorio: no se edita aquí.
 
 Sonido: Salamander Grand Piano, de Alexander Holm (CC BY 3.0).
+
+Mandos del Roland FP-30X: direcciones documentadas por [RolandFP30xController](https://github.com/aortegaCampanillas/RolandFP30xController), © 2026 RolandFP30xController contributors, licencia MIT. Proyecto personal sin relación con Roland.
