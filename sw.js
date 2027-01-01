@@ -1,5 +1,5 @@
 // Guarda la aplicación y los sonidos para abrirla al instante y sin conexión. Los datos de la hoja nunca pasan por aquí.
-const V = "piano-178d07213e", C = V + "r", SON = "piano-sonidos-1", FIJOS = ["./", "manifest.webmanifest", "icono-192.png", "icono-512.png"];
+const V = "piano-7870793cda", C = V + "r", SON = "piano-sonidos-1", FIJOS = ["./", "manifest.webmanifest", "icono-192.png?v=2", "icono-512.png?v=2"];
 // ---- Apertura inmediata: bloque común a todas las aplicaciones. Fuente y explicación: ops/docs/informes/apertura-rapida.md ----
 // Se enseña lo guardado sin esperar a la red. Unos segundos después se comprueba si hay versión nueva y, si la hay,
 // se guarda entera para la próxima apertura: nunca se mezclan archivos de dos versiones.
